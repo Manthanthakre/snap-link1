@@ -40,7 +40,7 @@ Follow these steps to run the project locally.
 ### Clone the Repository
 ```bash
 git clone https://github.com/<your-username>/snap-link.git
-cd snap-link
+cd snap-link1
 
 cd server
 npm install
